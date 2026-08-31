@@ -1,0 +1,74 @@
+{
+  "boards": [
+    {
+      "id": "b1",
+      "name": "Product Launch"
+    },
+    {
+      "id": "b2",
+      "name": "Website Redesign"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "boardId": "b1",
+      "title": "Draft launch announcement",
+      "description": "Write the blog post and email copy for the launch.",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-09-05",
+      "createdAt": "2026-08-20T10:00:00.000Z"
+    },
+    {
+      "id": "t2",
+      "boardId": "b1",
+      "title": "Finalize pricing page",
+      "description": "Confirm tiers with finance and update copy.",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-09-02",
+      "createdAt": "2026-08-19T10:00:00.000Z"
+    },
+    {
+      "id": "t3",
+      "boardId": "b1",
+      "title": "QA checkout flow",
+      "description": "Run through checkout on staging with test cards.",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-09-08",
+      "createdAt": "2026-08-21T10:00:00.000Z"
+    },
+    {
+      "id": "t4",
+      "boardId": "b1",
+      "title": "Set up analytics events",
+      "description": "Track signup, upgrade, and churn events.",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-08-28",
+      "createdAt": "2026-08-15T10:00:00.000Z"
+    },
+    {
+      "id": "t5",
+      "boardId": "b1",
+      "title": "Brief support team",
+      "description": "Share FAQ doc and known issues list.",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-09-10",
+      "createdAt": "2026-08-22T10:00:00.000Z"
+    },
+    {
+      "title": "have breakfast",
+      "description": "at 10 have breakfast",
+      "priority": "medium",
+      "dueDate": "2026-08-31",
+      "boardId": "b2",
+      "status": "todo",
+      "createdAt": "2026-08-31T03:32:02.864Z",
+      "id": "gf2zAtE"
+    }
+  ]
+}
