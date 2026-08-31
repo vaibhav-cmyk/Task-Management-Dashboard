@@ -37,7 +37,7 @@ a mock REST API.
 Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/<your-username>/task-dashboard.git
+git clone https://github.com/vaibhav-cmyk/Task-Management-Dashboard.git
 cd task-dashboard
 npm install
 ```
